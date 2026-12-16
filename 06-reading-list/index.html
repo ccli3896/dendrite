@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal reading list and notes on books.">
+  <title>Reading list</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fcfbf8;
+      --ink: #292b28;
+      --muted: #656962;
+      --line: #dedfd8;
+      --accent: #52705c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 15px/1.6 system-ui, -apple-system, sans-serif;
+    }
+    main { max-width: 1180px; margin: 0 auto; padding: 64px 32px; }
+    h1 { font: 400 clamp(36px, 5vw, 52px)/1.15 Georgia, serif; margin: 0 0 38px; letter-spacing: -.035em; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th { font-size: 12px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    th, td { padding: 15px 14px; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th:first-child, td:first-child { padding-left: 0; }
+    th:last-child, td:last-child { padding-right: 0; }
+    td { overflow-wrap: anywhere; }
+    td.book-title { font-family: Georgia, serif; font-size: 18px; font-weight: 600; }
+    td.date, td.book-progress { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    td.comment { min-width: 180px; white-space: pre-wrap; }
+    td.notes { white-space: nowrap; }
+    td.notes a { color: var(--accent); text-underline-offset: .2em; }
+    .progress-value { display: block; margin-bottom: 6px; }
+    progress { display: block; width: 76px; height: 5px; appearance: none; border: 0; border-radius: 6px; overflow: hidden; background: var(--line); accent-color: var(--accent); }
+    progress::-webkit-progress-bar { background: var(--line); }
+    progress::-webkit-progress-value { background: var(--accent); }
+    progress::-moz-progress-bar { background: var(--accent); }
+    .empty { color: var(--muted); padding: 22px 0; margin: 0; }
+    [hidden] { display: none !important; }
+    @media (max-width: 900px) {
+      main { padding: 38px 22px; }
+      h1 { margin-bottom: 24px; }
+      .table-wrap { overflow-x: auto; }
+      table { min-width: 850px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Reading list</h1>
+    <div class="table-wrap">
+      <table aria-label="Books in my reading list">
+        <thead>
+          <tr>
+            <th scope="col">Title</th>
+            <th scope="col">Author</th>
+            <th scope="col">Published</th>
+            <th scope="col">Started</th>
+            <th scope="col">Finished</th>
+            <th scope="col">Progress</th>
+            <th scope="col">Comments</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody id="book-list"></tbody>
+      </table>
+    </div>
+    <p id="empty" class="empty">No books listed yet.</p>
+    <noscript><p>Enable JavaScript to view the reading list.</p></noscript>
+  </main>
+  <script src="books.js"></script>
+  <script>
+    const list = document.getElementById('book-list');
+    const entries = typeof books === 'undefined' ? [] : books;
+    const field = (row, value, className = '') => {
+      const cell = document.createElement('td');
+      cell.className = className;
+      cell.textContent = value == null || value === '' ? '—' : value;
+      row.appendChild(cell);
+      return cell;
+    };
+    for (const book of entries) {
+      const row = document.createElement('tr');
+      field(row, book.title, 'book-title');
+      field(row, book.author);
+      field(row, book.published, 'date');
+      field(row, book.started, 'date');
+      field(row, book.finished, 'date');
+      const progress = field(row, '', 'book-progress');
+      if (typeof book.progress === 'number' && Number.isFinite(book.progress)) {
+        const value = Math.max(0, Math.min(100, book.progress));
+        progress.textContent = '';
+        const label = document.createElement('span');
+        label.className = 'progress-value';
+        label.textContent = `${value}%`;
+        const bar = document.createElement('progress');
+        bar.max = 100;
+        bar.value = value;
+        bar.setAttribute('aria-label', `Reading progress: ${value}%`);
+        progress.append(label, bar);
+      }
+      field(row, book.comments, 'comment');
+      const notes = field(row, '', 'notes');
+      if (typeof book.notes === 'string' && /^notes\/[a-zA-Z0-9][a-zA-Z0-9_-]*\.md$/.test(book.notes)) {
+        const link = document.createElement('a');
+        link.href = book.notes.replace(/\.md$/, '.html');
+        link.textContent = 'Read notes';
+        link.setAttribute('aria-label', `Read notes on ${book.title || 'this book'}`);
+        notes.textContent = '';
+        notes.appendChild(link);
+      }
+      list.appendChild(row);
+    }
+    document.getElementById('empty').hidden = entries.length > 0;
+  </script>
+</body>
+</html>

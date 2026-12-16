@@ -21,3 +21,6 @@ From paper, [*Adaptive behaviors emerge from Hebbian-like plasticity through fle
 
 ## [05-sudoku-adfree](https://ccli3896.github.io/dendrite/05-sudoku-adfree/)
 Simple sudoku site for a friend.
+
+## [06-reading-list](https://ccli3896.github.io/dendrite/06-reading-list/)
+A personal reading log.
