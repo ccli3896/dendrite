@@ -11,4 +11,36 @@ const books = [
     progress: 33,
     notes: "notes/Breath.md"
   },
+
+    {
+    title: "1Q84",
+    author: "Haruki Murakami",
+    published: "2009",
+    started: "2026-12-12",
+    finished: "",
+    progress: 6,
+    //notes: "notes/[].md"
+  },
+
+  {
+    title: "The Brain, In Theory",
+    author: "Romain Brette",
+    published: "2026",
+    started: "2026",
+    finished: "",
+    progress: 40,
+    //notes: "notes/[].md"
+  },
+
+  {
+    title: "Strangers",
+    author: "Belle Burden",
+    published: "2026",
+    started: "2026-12-12",
+    finished: "2026-12-12",
+    progress: 100,
+    comment: "not my favorite but read it quickly I guess"
+  },
+
 ];
+
