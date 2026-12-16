@@ -39,7 +39,7 @@ const books = [
     started: "2026-12-12",
     finished: "2026-12-12",
     progress: 100,
-    comment: "not my favorite but read it quickly I guess"
+    comments: "not my favorite but read it quickly I guess"
   },
 
 ];

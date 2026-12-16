@@ -1,10 +1,4 @@
 
----
-layout: reading-notes
-title: "Breath"
-author: "James Nestor"
----
-
 ## General notes
 
 Just taking notes on inconsistencies. Largely agree with the premise that people should breathe through their noses, but does recall Adam Mastroianni's point about how many nonfiction books should be blog posts.
