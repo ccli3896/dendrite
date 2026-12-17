@@ -1,12 +1,6 @@
 # dendrite
 
-![Progress](07-writing/progress.svg)
-
-Recently I did a deep-ish dive into https://vanshkumar.net/ and really liked its openness and random notes scattered around. It made me want to do something similar. But I think I need structure, and gamification works really well on me, so I'm starting a 100-day challenge where I write 1000 words per day. Each day, I'll post an excerpt [here](https://ccli3896.github.io/dendrite/07-writing/).
-
-Any thoughts, feel free to DM me at https://ccli.substack.com/
-
-Computational neuroscience demos and misc other things. || [ccli.substack.com](ccli.substack.com)
+Computational neuroscience demos and misc other things. \|\| [ccli.substack.com](https://ccli.substack.com/)
 
 ## [01-barcodes](https://ccli3896.github.io/dendrite/01-barcodes/)
 Interactive demo of [Ching Fang's repo here](https://github.com/chingf/barcodes); all errors are mine. Built using Claude and Gemini.
@@ -31,6 +25,8 @@ Simple sudoku site for a friend.
 
 ## [06-reading-list](https://ccli3896.github.io/dendrite/06-reading-list/)
 A personal reading log.
+
+## [07-writingchallenge](https://ccli3896.github.io/dendrite/07-writingchallenge/)
 
 <script data-goatcounter="https://ccli3896.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
