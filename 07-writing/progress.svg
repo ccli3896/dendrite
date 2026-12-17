@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 170" width="700" role="img" aria-label="Day 1 of 100">
+<rect width="700" height="170" rx="12" fill="#eef4f3"/>
+<path d="M50.0 88.0 L56.9 84.5 L63.8 81.0 L70.6 77.6 L77.5 74.4 L84.4 71.3 L91.2 68.5 L98.1 66.0 L105.0 63.7 L111.9 61.8 L118.8 60.3 L125.6 59.1 L132.5 58.4 L139.4 58.0 L146.2 58.1 L153.1 58.6 L160.0 59.5 L166.9 60.8 L173.8 62.4 L180.6 64.4 L187.5 66.8 L194.4 69.4 L201.2 72.3 L208.1 75.4 L215.0 78.7 L221.9 82.1 L228.8 85.6 L235.6 89.2 L242.5 92.7 L249.4 96.1 L256.2 99.5 L263.1 102.7 L270.0 105.6 L276.9 108.4 L283.8 110.8 L290.6 112.9 L297.5 114.7 L304.4 116.1 L311.2 117.2 L318.1 117.8 L325.0 118.0 L331.9 117.8 L338.8 117.2 L345.6 116.1 L352.5 114.7 L359.4 112.9 L366.2 110.8 L373.1 108.4 L380.0 105.6 L386.9 102.7 L393.8 99.5 L400.6 96.1 L407.5 92.7 L414.4 89.2 L421.2 85.6 L428.1 82.1 L435.0 78.7 L441.9 75.4 L448.8 72.3 L455.6 69.4 L462.5 66.8 L469.4 64.4 L476.2 62.4 L483.1 60.8 L490.0 59.5 L496.9 58.6 L503.8 58.1 L510.6 58.0 L517.5 58.4 L524.4 59.1 L531.2 60.3 L538.1 61.8 L545.0 63.7 L551.9 66.0 L558.8 68.5 L565.6 71.3 L572.5 74.4 L579.4 77.6 L586.2 81.0 L593.1 84.5 L600.0 88.0" fill="none" stroke="#8a9a8f" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+<path d="M700 128 Q640 122 560 116" fill="none" stroke="#7a5a3f" stroke-width="9" stroke-linecap="round"/>
+<path d="M650 123 q14 -26 34 -24 q-8 22 -34 24" fill="#7fa07a"/>
+<g transform="translate(55.5 85.2)">
+<path d="M-14 0 L-32 -8 L-28 6 Z" fill="#3f6f8f"/>
+<ellipse rx="19" ry="13" fill="#5b93b5"/>
+<ellipse cx="3" cy="5" rx="12" ry="7" fill="#f3e3c3"/>
+<circle cx="16" cy="-8" r="10" fill="#5b93b5"/>
+<path d="M25 -10 L36 -7 L25 -4 Z" fill="#e3973f"/>
+<circle cx="19" cy="-10" r="2" fill="#202522"/>
+<path d="M-8 -4 Q-6 -30 12 -26 Q8 -10 4 -2 Z" fill="#3f6f8f"><animateTransform attributeName="transform" type="rotate" values="0;-22;0" dur="1.2s" repeatCount="indefinite"/></path>
+</g>
+<path d="M573 98 Q600 140 629 98 Z" fill="#a9824f"/>
+<path d="M573 100 q28 12 56 -1 M578 108 q22 11 46 -2 M586 116 q14 7 30 -2 M570 97 l16 9 M632 96 l-17 11" fill="none" stroke="#6f5230" stroke-width="2" stroke-linecap="round"/>
+<text x="350" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#3d4a42">Day 1 of 100</text>
+</svg>
