@@ -225,7 +225,7 @@ I wanted to start accumulating notes, too. But I thought I needed a bit of struc
 
 Any thoughts, feel free to DM me at <https://ccli.substack.com/>.
 
-(Each excerpt is from what I wrote that day, with light edits to make sense or preserve anonymity. Footnotes are thoughts I had upon a reread.)
+(Each calendar date links to an excerpt I wrote that day, with light edits to make sense or preserve anonymity. Footnotes are thoughts I had upon a reread.)
 
 
 [^1]: Although to be honest, Anne's point was that you probably shouldn't do this.
