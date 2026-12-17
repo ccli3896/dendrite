@@ -230,7 +230,7 @@ Any thoughts, feel free to DM me at <https://ccli.substack.com/>.
 
 [^1]: Although to be honest, Anne's point was that you probably shouldn't do this.
 
-    *“I used to buy little pieces of furniture for holding books, paper, gewgaws, whenever the most recent piece of furniture I’d bought for this purpose was crammed with stuff. So I might have three cute cabinets and bookcases in one room. And I loved each of them. One day I had an epiphany: Not only were my small pieces of furniture crammed with stuff, but my rooms were crammed with small pieces of furniture. They were low to the ground and it felt like having a few of the Seven Dwarfs in each room.*
+    *“I used to buy little pieces of furniture for holding books, paper, gewgaws, whenever the most recent piece of furniture I’d bought for this purpose was crammed with stuff. So I might have three cute cabinets and bookcases in one room. And I loved each of them. One day I had an epiphany: Not only were my small pieces of furniture crammed with stuff, but my rooms were crammed with small pieces of furniture...*
 
     *Uncramming—in all realms of life—makes everything better, clearer, lighter, whether it is the breakfast nook or a long sentence.”*
 
