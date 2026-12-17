@@ -74,6 +74,8 @@
 <script>
   // Shows each footnote beside the line it belongs to on wide screens.
   (function () {
+    // No sidebar on the challenge page (the one with the calendar).
+    if (document.querySelector('.cal')) return;
     var main = document.querySelector('main');
     var notes = [];
     document.querySelectorAll('article sup a[href^="#fn:"]').forEach(function (ref) {
