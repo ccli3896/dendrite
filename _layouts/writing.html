@@ -33,6 +33,9 @@
     article table { border-collapse: collapse; display: block; overflow-x: auto; }
     article th, article td { border-bottom: 1px solid var(--line); padding: 8px 12px; text-align: left; }
     @media (max-width: 600px) { main { padding: 28px 22px 56px; } }
+    /* Footnotes at the bottom (narrow screens): set well apart from the writing. */
+    article .footnotes { margin-top: 4em; padding: 18px 20px 4px; background: #f0efe9; border-top: 3px solid var(--accent); border-radius: 0 0 8px 8px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+    article .footnotes ol { padding-left: 1.4em; margin: 0; }
     .sidenote { display: none; }
     @media (min-width: 1100px) {
       main.has-notes { position: relative; margin-left: max(24px, calc(50% - 520px)); }
@@ -41,6 +44,9 @@
       .sidenote p { margin: 0 0 .5em; }
     }
     .cal { margin-bottom: 1.5em; }
+    .note-pop { position: absolute; z-index: 10; box-sizing: border-box; width: min(320px, calc(100vw - 24px)); padding: 12px 14px; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.12); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+    .note-pop p { margin: 0 0 .7em; }
+    .note-pop > :last-child { margin-bottom: 0; }
   </style>
 </head>
 <body>
@@ -99,5 +105,39 @@
 </script>
 <script data-goatcounter="https://ccli3896.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+  // Footnotes pop up when their number is hovered, tapped or focused.
+  (function () {
+    var pop, timer;
+    function close() { clearTimeout(timer); if (pop) pop.remove(); pop = null; }
+    function closeSoon() { clearTimeout(timer); timer = setTimeout(close, 250); }
+    function open(ref) {
+      var item = document.getElementById(ref.getAttribute('href').slice(1));
+      if (!item) return;
+      close();
+      pop = document.createElement('div');
+      pop.className = 'note-pop';
+      pop.innerHTML = item.innerHTML;
+      pop.querySelectorAll('.reversefootnote').forEach(function (a) { a.remove(); });
+      document.body.appendChild(pop);
+      var box = ref.getBoundingClientRect();
+      var left = Math.max(12, Math.min(box.left - 20, document.documentElement.clientWidth - pop.offsetWidth - 12));
+      pop.style.left = left + window.scrollX + 'px';
+      pop.style.top = box.bottom + window.scrollY + 6 + 'px';
+      pop.addEventListener('pointerenter', function () { clearTimeout(timer); });
+      pop.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') closeSoon(); });
+    }
+    document.querySelectorAll('article sup a[href^="#fn:"]').forEach(function (ref) {
+      ref.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') open(ref); });
+      ref.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') closeSoon(); });
+      ref.addEventListener('focus', function () { open(ref); });
+      ref.addEventListener('click', function (e) { e.preventDefault(); open(ref); });
+    });
+    document.addEventListener('pointerdown', function (e) {
+      if (pop && !pop.contains(e.target) && !e.target.closest('article sup a')) close();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  })();
+</script>
 </body>
 </html>
