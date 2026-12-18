@@ -221,6 +221,8 @@ title: "Writing"
 </svg>
 </div>
 
+<p class='cal-hint'>Click a date to read that day&#39;s excerpt.</p>
+
 Recently I did a deep-ish dive into <https://vanshkumar.net/>. I really liked its openness and its feeling of random notes scattered around, like how the writer Anne Lamott wrote about stuffing her office full of cute and tiny furniture, each full of scraps.[^1] Another project with this feeling that I've liked lately is [pinos.world](https://pinos.world/). In summary, I have been inspired by one real guy, one real writer, and one AI bird.
 
 I wanted to start accumulating notes, too. But I thought I needed a bit of structure to start. Gamification works really well on me (thanks Duolingo) so I'm beginning a 100-day challenge where I write 1000 words per day. Each day, I'll post an excerpt here.
