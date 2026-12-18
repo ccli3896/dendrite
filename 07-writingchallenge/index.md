@@ -15,8 +15,10 @@ title: "Writing"
 <rect x="30" y="196" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-17: 1231" data-day="17" data-words="1231"></rect>
 <text x="48" y="218" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">17</text>
 </a>
-<rect x="30" y="236" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-18: 0" data-day="18" data-words="0"></rect>
+<a href="2026-12-18.html">
+<rect x="30" y="236" width="36" height="36" rx="5" fill="#F1F0F8" aria-label="2026-12-18: 967" data-day="18" data-words="967"></rect>
 <text x="48" y="258" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">18</text>
+</a>
 <rect x="30" y="276" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-19: 0" data-day="19" data-words="0"></rect>
 <text x="48" y="298" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">19</text>
 <rect x="30" y="316" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-20: 0" data-day="20" data-words="0"></rect>
