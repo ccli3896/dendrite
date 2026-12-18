@@ -27,6 +27,3 @@ Simple sudoku site for a friend.
 A personal reading log.
 
 ## [07-writingchallenge](https://ccli3896.github.io/dendrite/07-writingchallenge/)
-
-<script data-goatcounter="https://ccli3896.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
