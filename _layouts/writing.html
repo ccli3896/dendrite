@@ -48,6 +48,12 @@
     .note-pop { position: absolute; z-index: 10; box-sizing: border-box; width: min(320px, calc(100vw - 24px)); padding: 12px 14px; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.12); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
     .note-pop p { margin: 0 0 .7em; }
     .note-pop > :last-child { margin-bottom: 0; }
+    .find { margin: 0 0 2.2em; }
+    .find input { width: 100%; box-sizing: border-box; padding: 9px 12px; font: 15px system-ui, sans-serif; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+    .find .hit { display: block; padding: 10px 2px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 15px; line-height: 1.5; }
+    .find .hit strong { display: block; font-size: 13px; font-weight: 600; color: var(--muted); }
+    .find mark { background: #e3ecd9; color: inherit; padding: 0 1px; border-radius: 2px; }
+    .find .none { padding: 10px 2px; color: var(--muted); font-size: 14px; }
   </style>
 </head>
 <body>
@@ -55,6 +61,7 @@
     {% if page.title != "Writing" %}    <a class="back" href="{{ '/07-writingchallenge/' | relative_url }}">← All writing</a>{% endif %}
     <header>
       <h1>{{ page.title | escape }}</h1>
+      {% if page.title == "Writing" %}<p class="author"><a href="analysis.html">Analysis</a></p>{% endif %}
     </header>
     <article>
       {{ content }}
@@ -140,6 +147,47 @@
       if (pop && !pop.contains(e.target) && !e.target.closest('article sup a')) close();
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  })();
+</script>
+<script>
+  // Search over the published excerpts, using search.json.
+  (function () {
+    var box = document.querySelector('.search');
+    if (!box) return;
+    var out = document.querySelector('.results'), data = null;
+    function load() {
+      if (data) return Promise.resolve(data);
+      return fetch('search.json').then(function (r) { return r.json(); })
+        .catch(function () { return []; }).then(function (d) { data = d; return d; });
+    }
+    function run() {
+      var q = box.value.trim().toLowerCase();
+      out.textContent = '';
+      if (!q) return;
+      load().then(function (items) {
+        if (box.value.trim().toLowerCase() !== q) return;
+        var n = 0;
+        items.slice().reverse().forEach(function (it) {
+          var i = it.t.toLowerCase().indexOf(q);
+          if (i < 0) return;
+          n++;
+          var a = document.createElement('a');
+          a.className = 'hit';
+          a.href = it.d + '.html';
+          var h = document.createElement('strong');
+          h.textContent = it.d;
+          var s = Math.max(0, i - 60), e = Math.min(it.t.length, i + q.length + 90);
+          var m = document.createElement('mark');
+          m.textContent = it.t.slice(i, i + q.length);
+          var p = document.createElement('span');
+          p.append((s ? '\u2026' : '') + it.t.slice(s, i), m, it.t.slice(i + q.length, e) + (e < it.t.length ? '\u2026' : ''));
+          a.append(h, p);
+          out.appendChild(a);
+        });
+        if (!n) { var none = document.createElement('div'); none.className = 'none'; none.textContent = 'No results'; out.appendChild(none); }
+      });
+    }
+    box.addEventListener('input', run);
   })();
 </script>
 </body>

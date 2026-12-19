@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis — Writing</title>
+<script data-goatcounter="https://ccli3896.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+  :root { color-scheme: light; --ink:#292b28; --muted:#656962; --line:#dedfd8; --accent:#52705c; }
+  body { font: 17px/1.65 Georgia, "Times New Roman", serif; color: var(--ink); background: #fcfbf8; margin: 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 18px; }
+  h1 { font-size: 28px; font-weight: 600; margin: 0; }
+  select { font: 15px system-ui, sans-serif; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
+  nav { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 0 0 26px; }
+  nav button { font: 15px system-ui, sans-serif; background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 14px; color: var(--muted); cursor: pointer; }
+  nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  section[hidden] { display: none; }
+  h3 { font: 600 13px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin: 28px 0 10px; }
+  h3:first-child { margin-top: 0; }
+  .small { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin: 0 0 10px; }
+  .empty { font: 15px system-ui, sans-serif; color: var(--muted); padding: 12px 0; }
+  .ctx { font-size: 15px; font-style: italic; color: var(--muted); margin: 0 0 10px; }
+  .orig { background: #fff; border-left: 3px solid var(--accent); padding: 12px 16px; margin: 0 0 12px; font-size: 16px; }
+  .task { font: 15px/1.5 system-ui, sans-serif; margin: 0 0 14px; padding-left: 20px; }
+  textarea { width: 100%; min-height: 180px; box-sizing: border-box; font: 16px/1.6 Georgia, serif; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px; resize: vertical; }
+  .btn { font: 14px system-ui, sans-serif; padding: 8px 14px; border-radius: 7px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font: 14px/1.5 system-ui, sans-serif; }
+  td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  ol.ideas { padding-left: 22px; margin: 0; }
+  ol.ideas li { margin: 0 0 12px; }
+  ol.ideas .d { font: 13px system-ui, sans-serif; color: var(--muted); margin-left: 6px; }
+  ol.ideas .w { display: block; font: 15px/1.55 system-ui, sans-serif; color: var(--ink); margin-top: 4px; }
+  ol.ideas .n { display: block; font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 4px; }
+  ol.ideas li { margin-bottom: 20px !important; }
+  .sbs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sbs .col { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; font-size: 15px; line-height: 1.6; }
+  .sbs .col h4 { font: 600 13px system-ui, sans-serif; color: var(--accent); margin: 0 0 8px; }
+  .sbs .col p { margin: 0 0 10px; }
+  @media (max-width: 640px) { .sbs { grid-template-columns: 1fr; } }
+  ul.plain { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; margin: 0; }
+  ul.plain li { margin: 0 0 8px; }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  .back { display: inline-block; font: 14px system-ui, sans-serif; margin: 0 0 24px; }
+  .sbs .col p.q { font-size: 18px; font-style: italic; margin: 0 0 2px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← All writing</a>
+  <div class="top">
+    <h1>Analysis</h1>
+    <select id="week" aria-label="Week"></select>
+  </div>
+
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-tab="revise">Revise</button>
+    <button role="tab" aria-selected="false" data-tab="pd">Compare</button>
+    <button role="tab" aria-selected="false" data-tab="ideas">Ideas</button>
+  </nav>
+
+  <section id="revise"></section>
+  <section id="pd" hidden></section>
+  <section id="ideas" hidden></section>
+</main>
+
+<script>
+  var WEEKS = [
+    { id: '2026-12-21', label: '21–27 Dec', exercise: null, ideas: [], cmp: null, log: [] },
+    {
+      id: '2026-12-14', label: '14–20 Dec',
+      exercise: {
+        from: '19 Dec',
+        text: 'The same is true for writers\u2014in the literature class I took in graduate school, the professor had some writers come in to give lectures. They spoke like they wrote, and those writers in particular wrote in idiosyncratic ways that didn\u2019t really form normal speech patterns. They\u2019d refined themselves, being alone with their thoughts in such an extreme way, until they communicated differently from other people.',
+        setup: 'The idea so far: you and your partner suspect that long solitary thinking makes people speak strangely. You\u2019ve just used mathematicians as the example.',
+        before: '\u2026from my own experience, I can see the pattern, that people who have been doing math for too long do start to speak in unusual ways.',
+        after: 'This also reminds me of a lecture Lillicrap from DeepMind gave at the Kempner Institute once\u2026',
+        task: ['Show how one of those writers actually spoke, instead of describing it.', 'Make the last sentence shorter.']
+      },
+      ideas: [
+        { t: 'Sharing research while it\u2019s in progress', d: '18 Dec',
+          w: 'Most ready. It has a real question (is fear of being scooped a good reason to stay quiet?), a personal stake, and a source in the Erd\u0151s biography.',
+          n: 'Next: build it around \u201cI am slow\u2026 I keep doggedly at a target.\u201d Move the trivia-game story out of the footnote and into the body.' },
+        { t: 'Solitary thinking changes how people talk', d: '19 Dec',
+          w: 'Most original. Erd\u0151s and G\u00f6del, writers who speak like they write, and the \u201calone with the internet\u201d line all point at one question.',
+          n: 'Next: keep only the solitude argument and cut the dreams, mazes and LLMs. Check the G\u00f6del and Lillicrap details first.' },
+        { t: 'Time, not talent, in learning', d: '18 Dec',
+          w: 'Short and clean, with a strong last line: \u201cChildren have unreasonable amounts of time.\u201d',
+          n: 'Next: it needs one more example or a source to reach full length.' },
+        { t: 'Writing, skiing and maze-running', d: '19 Dec',
+          w: 'The shared half-asleep replays are a good hook, but the argument about generation and perception is still exploratory.',
+          n: 'Next: let it sit. It could follow the solitude piece later.' },
+        { t: 'AI and theoretical science', d: '17 Dec',
+          w: 'Timely, but many people are already writing about it. The best parts are small: \u201cthe work is the interpretation\u201d and knowing when to switch projects.',
+          n: 'Next: save the one-liners for another piece.' }
+      ],
+      cmp: {
+        mine: ['The same is true for writers\u2014in the literature class I took in graduate school, the professor had some writers come in to give lectures. They spoke like they wrote, and those writers in particular wrote in idiosyncratic ways that didn\u2019t really form normal speech patterns. They\u2019d refined themselves, being alone with their thoughts in such an extreme way, until they communicated differently from other people.'],
+        theirs: {
+          h: 'Elif Batuman, \u201cBabel in California\u201d (2005)',
+          quote: 'IS IT TRUE THAT YOU DESPISE ME?',
+          cite: 'Babel\u2019s daughter to a scholar at dinner, as quoted in the London Review of Books',
+          para: 'Batuman, then a Stanford grad student, writes about a conference of Isaac Babel scholars and the writer\u2019s surviving family. She never tells you that people who live inside books are strange. She lets them talk, and quotes their odd speech straight.'
+        },
+        notes: [
+          'You tell the reader the writers spoke strangely. Batuman lets them speak.',
+          'She counts herself among the obsessives. You stand outside (\u201cthose writers\u201d).',
+          'She\u2019s funny about it. Yours reads more like a diagnosis.'
+        ],
+        full: { t: 'Read an excerpt (FSG)', u: 'https://fsgworkinprogress.com/2017/05/11/the-possessed/' }
+      },
+      log: []
+    }
+  ];
+
+  var sel = document.getElementById('week');
+  WEEKS.forEach(function (w) { var o = document.createElement('option'); o.value = w.id; o.textContent = w.label; sel.appendChild(o); });
+  sel.value = '2026-12-14';
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function cur() { return WEEKS.filter(function (w) { return w.id === sel.value; })[0]; }
+
+  function renderRevise(w) {
+    var s = document.getElementById('revise'); s.textContent = '';
+    if (!w.exercise) { s.appendChild(el('p', 'empty', 'Nothing yet this week.')); }
+    else {
+      var x = w.exercise;
+      s.appendChild(el('h3', null, 'Optional \u00b7 from ' + x.from));
+      if (x.setup) s.appendChild(el('p', 'small', x.setup));
+      if (x.before) s.appendChild(el('p', 'ctx', x.before));
+      s.appendChild(el('p', 'orig', x.text));
+      if (x.after) s.appendChild(el('p', 'ctx', x.after));
+      var ul = el('ul', 'task'); x.task.forEach(function (t) { ul.appendChild(el('li', null, t)); }); s.appendChild(ul);
+      var ta = el('textarea'); ta.placeholder = 'Your version'; s.appendChild(ta);
+      var b = el('button', 'btn', 'Done'); s.appendChild(b);
+      b.addEventListener('click', function () {
+        var t = ta.value.trim(); if (!t) return;
+        w.log.push({ done: new Date().toISOString().slice(0, 10), from: x.from, text: t });
+        renderRevise(w);
+      });
+    }
+    s.appendChild(el('h3', null, 'Log'));
+    if (!w.log.length) { s.appendChild(el('p', 'small', 'None yet.')); return; }
+    var tbl = el('table');
+    w.log.slice().reverse().forEach(function (e) {
+      var r = el('tr'); [e.done, e.text].forEach(function (v) { r.appendChild(el('td', null, v)); }); tbl.appendChild(r);
+    });
+    s.appendChild(tbl);
+  }
+
+  function renderIdeas(w) {
+    var s = document.getElementById('ideas'); s.textContent = '';
+    if (!w.ideas.length) { s.appendChild(el('p', 'empty', 'Nothing yet this week.')); return; }
+    s.appendChild(el('h3', null, 'Best for Monday\u2019s piece'));
+    var ol = el('ol', 'ideas');
+    w.ideas.forEach(function (i) {
+      var li = el('li'); li.appendChild(document.createTextNode(i.t)); li.appendChild(el('span', 'd', i.d)); li.appendChild(el('span', 'w', i.w)); if (i.n) li.appendChild(el('span', 'n', i.n)); ol.appendChild(li);
+    });
+    s.appendChild(ol);
+  }
+
+  function renderCmp(w) {
+    var s = document.getElementById('pd'); s.textContent = '';
+    var c = w.cmp;
+    if (!c) { s.appendChild(el('p', 'empty', 'Nothing yet this week.')); return; }
+    var g = el('div', 'sbs');
+    var a = el('div', 'col'); a.appendChild(el('h4', null, 'You'));
+    var ex = w.exercise;
+    if (ex && ex.before) a.appendChild(el('p', 'ctx', ex.before));
+    c.mine.forEach(function (t) { a.appendChild(el('p', null, t)); });
+    if (ex && ex.after) a.appendChild(el('p', 'ctx', ex.after));
+    g.appendChild(a);
+    var b = el('div', 'col'); b.appendChild(el('h4', null, c.theirs.h));
+    var q = el('p', 'q', '\u201c' + c.theirs.quote + '\u201d'); b.appendChild(q);
+    b.appendChild(el('p', 'small', c.theirs.cite));
+    b.appendChild(el('p', null, c.theirs.para));
+    if (c.full) { var fp = el('p', 'small'); var fa = el('a', null, c.full.t); fa.href = c.full.u; fa.target = '_blank'; fa.rel = 'noopener'; fp.appendChild(fa); b.appendChild(fp); }
+    g.appendChild(b);
+    s.appendChild(g);
+    s.appendChild(el('h3', null, 'Notice'));
+    var ul = el('ul', 'plain'); c.notes.forEach(function (n) { ul.appendChild(el('li', null, n)); }); s.appendChild(ul);
+  }
+
+  function renderAll() { var w = cur(); renderRevise(w); renderIdeas(w); renderCmp(w); }
+
+  document.querySelectorAll('nav button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('nav button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('main > section').forEach(function (s) { s.hidden = s.id !== b.dataset.tab; });
+    });
+  });
+  sel.addEventListener('change', renderAll);
+  renderAll();
+</script>
+</body>
+</html>
