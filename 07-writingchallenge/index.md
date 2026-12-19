@@ -5,8 +5,8 @@ title: "Writing"
 
 <div class="cal">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="100%" font-family="system-ui, sans-serif">
-<text x="30" y="30" font-size="24" fill="#292b28">Day 2 of 100</text>
-<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 2</text>
+<text x="30" y="30" font-size="24" fill="#292b28">Day 3 of 100</text>
+<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 3</text>
 <text x="10" y="99" font-size="11" fill="#656962">M</text>
 <text x="10" y="179" font-size="11" fill="#656962">W</text>
 <text x="10" y="259" font-size="11" fill="#656962">F</text>
@@ -16,11 +16,13 @@ title: "Writing"
 <text x="48" y="218" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">17</text>
 </a>
 <a href="2026-12-18.html">
-<rect x="30" y="236" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-18: 1035" data-day="18" data-words="1035"></rect>
+<rect x="30" y="236" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-18: 1118" data-day="18" data-words="1118"></rect>
 <text x="48" y="258" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">18</text>
 </a>
-<rect x="30" y="276" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-19: 0" data-day="19" data-words="0"></rect>
-<text x="48" y="298" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">19</text>
+<a href="2026-12-19.html">
+<rect x="30" y="276" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-19: 1081" data-day="19" data-words="1081"></rect>
+<text x="48" y="298" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">19</text>
+</a>
 <rect x="30" y="316" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-20: 0" data-day="20" data-words="0"></rect>
 <text x="48" y="338" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">20</text>
 <rect x="70" y="76" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-21: 0" data-day="21" data-words="0"></rect>
