@@ -25,6 +25,8 @@
   .task { font: 15px/1.5 system-ui, sans-serif; margin: 0 0 14px; padding-left: 20px; }
   textarea { width: 100%; min-height: 180px; box-sizing: border-box; font: 16px/1.6 Georgia, serif; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px; resize: vertical; }
   .btn { font: 14px system-ui, sans-serif; padding: 8px 14px; border-radius: 7px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; margin-top: 8px; }
+  .rev { border-top: 1px solid var(--line); padding: 12px 0 2px; }
+  .rev p { margin: 4px 0 10px; font-size: 16px; }
   table { width: 100%; border-collapse: collapse; font: 14px/1.5 system-ui, sans-serif; }
   td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
   ol.ideas { padding-left: 22px; margin: 0; }
@@ -117,6 +119,11 @@
   WEEKS.forEach(function (w) { var o = document.createElement('option'); o.value = w.id; o.textContent = w.label; sel.appendChild(o); });
   sel.value = '2026-12-14';
 
+  var REVS = [];
+  function mondayOf(iso) {
+    var d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+    return d.toISOString().slice(0, 10);
+  }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function cur() { return WEEKS.filter(function (w) { return w.id === sel.value; })[0]; }
 
@@ -131,21 +138,17 @@
       s.appendChild(el('p', 'orig', x.text));
       if (x.after) s.appendChild(el('p', 'ctx', x.after));
       var ul = el('ul', 'task'); x.task.forEach(function (t) { ul.appendChild(el('li', null, t)); }); s.appendChild(ul);
-      var ta = el('textarea'); ta.placeholder = 'Your version'; s.appendChild(ta);
-      var b = el('button', 'btn', 'Done'); s.appendChild(b);
-      b.addEventListener('click', function () {
-        var t = ta.value.trim(); if (!t) return;
-        w.log.push({ done: new Date().toISOString().slice(0, 10), from: x.from, text: t });
-        renderRevise(w);
-      });
+      var ta = el('textarea'); ta.placeholder = 'Try it here (not saved)'; s.appendChild(ta);
     }
-    s.appendChild(el('h3', null, 'Log'));
-    if (!w.log.length) { s.appendChild(el('p', 'small', 'None yet.')); return; }
-    var tbl = el('table');
-    w.log.slice().reverse().forEach(function (e) {
-      var r = el('tr'); [e.done, e.text].forEach(function (v) { r.appendChild(el('td', null, v)); }); tbl.appendChild(r);
+    s.appendChild(el('h3', null, 'My revisions'));
+    var mine = REVS.filter(function (r) { return mondayOf(r.d) === w.id; });
+    if (!mine.length) { s.appendChild(el('p', 'small', 'None yet.')); return; }
+    mine.slice().reverse().forEach(function (r) {
+      var d = el('div', 'rev');
+      d.appendChild(el('div', 'small', r.d + (r.from ? ' \u00b7 revising ' + r.from : '')));
+      r.t.split(/\n\s*\n/).forEach(function (p) { d.appendChild(el('p', null, p)); });
+      s.appendChild(d);
     });
-    s.appendChild(tbl);
   }
 
   function renderIdeas(w) {
@@ -191,6 +194,9 @@
   });
   sel.addEventListener('change', renderAll);
   renderAll();
+  fetch('revisions.json').then(function (r) { return r.ok ? r.json() : []; })
+    .catch(function () { return []; })
+    .then(function (d) { REVS = Array.isArray(d) ? d : []; renderAll(); });
 </script>
 </body>
 </html>
