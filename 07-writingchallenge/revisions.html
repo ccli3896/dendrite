@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My revisions — Writing</title>
+<script data-goatcounter="https://ccli3896.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="analysis.css">
+</head>
+<body>
+<main>
+  <a class="back" href="analysis.html">← Review</a>
+  <h1>My revisions</h1>
+  <div id="list"></div>
+</main>
+<script src="analysis.js"></script>
+<script>
+  A.load().then(function (got) {
+    var box = document.getElementById('list');
+    var all = got.revs.slice().reverse();
+    if (!all.length) { box.appendChild(A.el('p', 'empty', 'None yet.')); return; }
+    all.forEach(function (r) { A.revision(box, r, got.data); });
+  });
+</script>
+</body>
+</html>

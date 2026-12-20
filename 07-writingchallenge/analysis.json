@@ -1,0 +1,128 @@
+{
+ "exercises": [
+  {
+   "date": "2026-12-19",
+   "fromIso": "2026-12-19",
+   "text": "The same *is* true for writers—in the literature class I took in graduate school, the professor had some writers come in to give lectures. They spoke like they wrote, and those writers in particular wrote in idiosyncratic ways that didn't really form normal speech patterns. They'd refined themselves, being alone with their thoughts in such an extreme way, until they communicated differently from other people.",
+   "setup": "The idea so far: you and your partner suspect that long solitary thinking makes people speak strangely. You’ve just used mathematicians as the example.",
+   "before": "…from my own experience, I can see the pattern, that people who have been doing math for too long do start to speak in unusual ways.",
+   "after": "This also reminds me of a lecture Lillicrap from DeepMind gave at the Kempner Institute once…",
+   "task": [
+    "Show how one of those writers actually spoke, instead of describing it.",
+    "Make the last sentence shorter."
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "fromIso": "2026-12-20",
+   "text": "But I guess that old thought-habit, of reminding myself that wherever I was was just temporary—maybe a defense mechanism, for when something didn’t feel great—that’s gone now, and it leaves a blankness in what I think about. Sometimes, when I was in Boston—not that often, but every once in a while (or am I kidding myself?)— I would think about what life would be like if I were able to move back to the UK. I would daydream about friends that had time to hang out because they weren’t always working, giant open parks to walk around in, gardens, restaurants, cafes to read in. Now that I’m here, though, what occupies that time spent daydreaming?",
+   "setup": "The idea so far: London feels like home, and for the first time you might stay. Everywhere else, you always knew you’d leave.",
+   "before": "I don’t know how to feel about that yet. London is my favorite place I’ve lived so far.",
+   "after": "Part of the reason I started this writing challenge was that I noticed I wrote much less than I used to this year…",
+   "task": [
+    "Cut it by a third. Start with the dashes and the parentheses.",
+    "Keep the daydream list."
+   ]
+  }
+ ],
+ "compares": [
+  {
+   "date": "2026-12-19",
+   "fromIso": "2026-12-19",
+   "mine": [
+    "The same *is* true for writers—in the literature class I took in graduate school, the professor had some writers come in to give lectures. They spoke like they wrote, and those writers in particular wrote in idiosyncratic ways that didn't really form normal speech patterns. They'd refined themselves, being alone with their thoughts in such an extreme way, until they communicated differently from other people."
+   ],
+   "theirs": {
+    "h": "Elif Batuman, “Babel in California” (2005)",
+    "quote": "IS IT TRUE THAT YOU DESPISE ME?",
+    "cite": "Babel’s daughter to a scholar at dinner, as quoted in the London Review of Books",
+    "para": "Batuman, then a Stanford grad student, writes about a conference of Isaac Babel scholars and the writer’s surviving family. She never tells you that people who live inside books are strange. She lets them talk, and quotes their odd speech straight."
+   },
+   "notes": [
+    "You tell the reader the writers spoke strangely. Batuman lets them speak.",
+    "She counts herself among the obsessives. You stand outside (“those writers”).",
+    "She’s funny about it. Yours reads more like a diagnosis."
+   ],
+   "full": {
+    "t": "Read an excerpt (FSG)",
+    "u": "https://fsgworkinprogress.com/2017/05/11/the-possessed/"
+   },
+   "keep": true
+  },
+  {
+   "date": "2026-12-20",
+   "fromIso": "2026-12-20",
+   "mine": [
+    "But I guess that old thought-habit, of reminding myself that wherever I was was just temporary—maybe a defense mechanism, for when something didn’t feel great—that’s gone now, and it leaves a blankness in what I think about. Sometimes, when I was in Boston—not that often, but every once in a while (or am I kidding myself?)— I would think about what life would be like if I were able to move back to the UK. I would daydream about friends that had time to hang out because they weren’t always working, giant open parks to walk around in, gardens, restaurants, cafes to read in. Now that I’m here, though, what occupies that time spent daydreaming?"
+   ],
+   "theirs": {
+    "h": "Rebecca Solnit, “The Blue of Distance” (2005)",
+    "quote": "only be relocated, not assuaged, by acquisition and arrival",
+    "cite": "A Field Guide to Getting Lost, 2005",
+    "para": "Solnit writes about the blue of far-off mountains as the colour of longing. When you reach them, they stop being blue, and the blue moves to the next range. Some longing, she argues, is worth keeping rather than curing by getting there."
+   },
+   "notes": [
+    "You’ve arrived where you used to daydream about, and the longing is gone. Solnit says it just moves. Which is true for you could be the whole piece.",
+    "She builds everything from one image (blue mountains). You have two, the daydream list and leaving Christianity. Pick one.",
+    "She never apologises. You add “or am I kidding myself?” and “not that often”."
+   ],
+   "full": {
+    "t": "Read it in Harper’s (subscribers)",
+    "u": "https://harpers.org/archive/2005/07/the-blue-of-distance"
+   },
+   "keep": false
+  }
+ ],
+ "weeks": [
+  {
+   "id": "2026-12-14",
+   "label": "14–20 Dec",
+   "monday": "Mon 28 Dec",
+   "thread": "Ideas 1, 4 and 5 share a thread: long stretches of time spent inside one thing.",
+   "ideas": [
+    {
+     "t": "What makes time stick",
+     "d": "20 Dec",
+     "w": "Most vivid. A real question (what makes time stay in memory?), a list of answers, and the cooking paragraph, the best writing of the week.",
+     "n": "Next: turn the list into prose and answer your own question. Cut the aside about today’s writing feeling less coherent."
+    },
+    {
+     "t": "Sharing research while it’s in progress",
+     "d": "18 Dec",
+     "w": "The most complete argument. It has a question, a personal stake and a source in the Erdős biography.",
+     "n": "Next: build it around “I am slow… I keep doggedly at a target.” Move the trivia-game story into the body."
+    },
+    {
+     "t": "When nothing is temporary any more",
+     "d": "20 Dec",
+     "w": "The most personal. A lifelong habit of planning to leave ends, and leaves a blank. The comparison with leaving Christianity is striking.",
+     "n": "Next: choose one image, the daydream list or Christianity. Today’s exercise is from this."
+    },
+    {
+     "t": "Solitary thinking changes how people talk",
+     "d": "19 Dec",
+     "w": "The most original. Your revision already made it concrete with John Jeremiah Sullivan.",
+     "n": "Next: keep the solitude argument and cut the dreams, mazes and LLMs."
+    },
+    {
+     "t": "Time, not talent, in learning",
+     "d": "18 Dec",
+     "w": "Short and clean, with a strong last line: “Children have unreasonable amounts of time.”",
+     "n": "Next: it needs one more example or a source."
+    },
+    {
+     "t": "Writing, skiing and maze-running",
+     "d": "19 Dec",
+     "w": "The shared half-asleep replays are a good hook, but the argument is still exploratory.",
+     "n": "Next: let it sit."
+    },
+    {
+     "t": "AI and theoretical science",
+     "d": "17 Dec",
+     "w": "Timely, but many people are already writing about it. The best parts are small one-liners.",
+     "n": "Next: save the one-liners for another piece."
+    }
+   ]
+  }
+ ]
+}
