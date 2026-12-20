@@ -25,8 +25,16 @@
   .task { font: 15px/1.5 system-ui, sans-serif; margin: 0 0 14px; padding-left: 20px; }
   textarea { width: 100%; min-height: 180px; box-sizing: border-box; font: 16px/1.6 Georgia, serif; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px; resize: vertical; }
   .btn { font: 14px system-ui, sans-serif; padding: 8px 14px; border-radius: 7px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; margin-top: 8px; }
-  .rev { border-top: 1px solid var(--line); padding: 12px 0 2px; }
-  .rev p { margin: 4px 0 10px; font-size: 16px; }
+  .rev { margin: 0 0 28px; }
+  .rev-label { font: 600 12px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; }
+  .rev-orig { background: #f0efe9; border-radius: 8px 8px 0 0; padding: 12px 16px; color: var(--muted); font-size: 15px; font-style: italic; }
+  .rev-orig .rev-label { color: var(--muted); font-style: normal; }
+  .rev-new { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0 0 8px 8px; padding: 12px 16px; font-size: 16px; }
+  .rev-orig + .rev-new { border-top: 0; }
+  .rev-new:only-child { border-radius: 8px; }
+  .rev-new .rev-label { color: var(--accent); }
+  .rev p { margin: 0 0 10px; }
+  .rev p:last-child { margin-bottom: 0; }
   table { width: 100%; border-collapse: collapse; font: 14px/1.5 system-ui, sans-serif; }
   td { padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
   ol.ideas { padding-left: 22px; margin: 0; }
@@ -72,7 +80,7 @@
     {
       id: '2026-12-14', label: '14–20 Dec',
       exercise: {
-        from: '19 Dec',
+        from: '19 Dec', fromIso: '2026-12-19',
         text: 'The same is true for writers\u2014in the literature class I took in graduate school, the professor had some writers come in to give lectures. They spoke like they wrote, and those writers in particular wrote in idiosyncratic ways that didn\u2019t really form normal speech patterns. They\u2019d refined themselves, being alone with their thoughts in such an extreme way, until they communicated differently from other people.',
         setup: 'The idea so far: you and your partner suspect that long solitary thinking makes people speak strangely. You\u2019ve just used mathematicians as the example.',
         before: '\u2026from my own experience, I can see the pattern, that people who have been doing math for too long do start to speak in unusual ways.',
@@ -124,6 +132,13 @@
     var d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
     return d.toISOString().slice(0, 10);
   }
+  function para(text) {
+    // Plain text with *italics* or _italics_ shown as italics.
+    var p = document.createElement('p');
+    var safe = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    p.innerHTML = safe.replace(/(^|[^\w*])\*([^*\n]+)\*(?!\w)/g, '$1<em>$2</em>').replace(/(^|[^\w_])_([^_\n]+)_(?!\w)/g, '$1<em>$2</em>');
+    return p;
+  }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function cur() { return WEEKS.filter(function (w) { return w.id === sel.value; })[0]; }
 
@@ -144,9 +159,17 @@
     var mine = REVS.filter(function (r) { return mondayOf(r.d) === w.id; });
     if (!mine.length) { s.appendChild(el('p', 'small', 'None yet.')); return; }
     mine.slice().reverse().forEach(function (r) {
+      var orig = r.o || '';
+      if (!orig) WEEKS.forEach(function (x) { if (x.exercise && x.exercise.fromIso === r.from) orig = x.exercise.text; });
       var d = el('div', 'rev');
-      d.appendChild(el('div', 'small', r.d + (r.from ? ' \u00b7 revising ' + r.from : '')));
-      r.t.split(/\n\s*\n/).forEach(function (p) { d.appendChild(el('p', null, p)); });
+      if (orig) {
+        var o = el('div', 'rev-orig'); o.appendChild(el('div', 'rev-label', 'Original' + (r.from ? ' \u00b7 ' + r.from : '')));
+        orig.split(/\n\s*\n/).forEach(function (p) { o.appendChild(para(p)); });
+        d.appendChild(o);
+      }
+      var n = el('div', 'rev-new'); n.appendChild(el('div', 'rev-label', 'My revision \u00b7 ' + r.d));
+      r.t.split(/\n\s*\n/).forEach(function (p) { n.appendChild(para(p)); });
+      d.appendChild(n);
       s.appendChild(d);
     });
   }
