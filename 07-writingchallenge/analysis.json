@@ -44,7 +44,7 @@
     "She’s funny about it. Yours reads more like a diagnosis."
    ],
    "full": {
-    "t": "Read an excerpt (FSG)",
+    "t": "Read the excerpt “The Babel Conference” (FSG, free)",
     "u": "https://fsgworkinprogress.com/2017/05/11/the-possessed/"
    },
    "keep": true
@@ -67,8 +67,8 @@
     "She never apologises. You add “or am I kidding myself?” and “not that often”."
    ],
    "full": {
-    "t": "Read it in Harper’s (subscribers)",
-    "u": "https://harpers.org/archive/2005/07/the-blue-of-distance"
+    "t": "Read long excerpts (The Marginalian, free)",
+    "u": "https://www.themarginalian.org/2014/08/20/rebecca-solnit-blue/"
    },
    "keep": false
   }
@@ -78,19 +78,19 @@
    "id": "2026-12-14",
    "label": "14–20 Dec",
    "monday": "Mon 28 Dec",
-   "thread": "Ideas 1, 4 and 5 share a thread: long stretches of time spent inside one thing.",
+   "thread": "Ideas 2, 4 and 5 share a thread: long stretches of time spent inside one thing.",
    "ideas": [
-    {
-     "t": "What makes time stick",
-     "d": "20 Dec",
-     "w": "Most vivid. A real question (what makes time stay in memory?), a list of answers, and the cooking paragraph, the best writing of the week.",
-     "n": "Next: turn the list into prose and answer your own question. Cut the aside about today’s writing feeling less coherent."
-    },
     {
      "t": "Sharing research while it’s in progress",
      "d": "18 Dec",
      "w": "The most complete argument. It has a question, a personal stake and a source in the Erdős biography.",
      "n": "Next: build it around “I am slow… I keep doggedly at a target.” Move the trivia-game story into the body."
+    },
+    {
+     "t": "What makes time stick",
+     "d": "20 Dec",
+     "w": "A real question (what makes time stay in memory?) and plenty of examples to answer it with.",
+     "n": "Next: pick the two or three examples that best answer the question, and cut the rest. Cut the aside about today’s writing feeling less coherent."
     },
     {
      "t": "When nothing is temporary any more",
