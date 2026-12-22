@@ -5,8 +5,8 @@ title: "Writing"
 
 <div class="cal">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="100%" font-family="system-ui, sans-serif">
-<text x="30" y="30" font-size="24" fill="#292b28">Day 5 of 100</text>
-<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 5</text>
+<text x="30" y="30" font-size="24" fill="#292b28">Day 6 of 100</text>
+<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 6</text>
 <text x="10" y="99" font-size="11" fill="#656962">M</text>
 <text x="10" y="179" font-size="11" fill="#656962">W</text>
 <text x="10" y="259" font-size="11" fill="#656962">F</text>
@@ -31,8 +31,10 @@ title: "Writing"
 <rect x="70" y="76" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-21: 1013" data-day="21" data-words="1013"></rect>
 <text x="88" y="98" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">21</text>
 </a>
-<rect x="70" y="116" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-22: 0" data-day="22" data-words="0"></rect>
-<text x="88" y="138" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">22</text>
+<a href="2026-12-22.html">
+<rect x="70" y="116" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-22: 1073" data-day="22" data-words="1073"></rect>
+<text x="88" y="138" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">22</text>
+</a>
 <rect x="70" y="156" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-23: 0" data-day="23" data-words="0"></rect>
 <text x="88" y="178" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">23</text>
 <rect x="70" y="196" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-24: 0" data-day="24" data-words="0"></rect>
