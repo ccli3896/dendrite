@@ -56,7 +56,7 @@ title: "Writing"
 <text x="128" y="98" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">28</text>
 </a>
 <a href="2026-12-29.html">
-<rect x="110" y="116" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-29: 1383" data-day="29" data-words="1383"></rect>
+<rect x="110" y="116" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-29: 1649" data-day="29" data-words="1649"></rect>
 <text x="128" y="138" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">29</text>
 </a>
 <rect x="110" y="156" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-30: 0" data-day="30" data-words="0"></rect>
