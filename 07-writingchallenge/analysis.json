@@ -35,6 +35,18 @@
     "Start from the pigeon, not the principle: one concrete line before any general claim.",
     "Replace “Let me look that up” with what you found (the liver). Keep your questions."
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "fromIso": "2026-12-29",
+   "text": "I was thinking that the next quantum revolution would be in the biological sciences, not the physical ones. But maybe this is going to be outdated thinking, separating the fields like this, marking territory. Because he also thinks that all fields will be wrapped up together soon. I wonder what it would mean to study the brain, or study the immune system. I wonder if he's right. I mean, I kind of hope he is, because I think (this isn't a unique opinion) that hyperspecialization causes blindness and narrowness, and is part of what's been holding us back in neuroscience, because the brain is one unified system, not completely separable components of memory, decision-making, movement, etc. that can just be stitched together after each part is understood on its own.",
+   "setup": "The idea so far: a mathematician friend thinks AI will fold every field back into one, like Renaissance natural philosophy, and he's thrilled rather than worried.",
+   "before": "He said he thinks this will lead to a grand unified theory of math, and it may well unify physics in the next year, too.",
+   "after": "Eve Marder used to (maybe still does, I haven't followed) write these big ambitious reviews of how neural networks might work.",
+   "task": [
+    "Add one concrete case of specialists missing something because they studied only their part. Your pigeon liver from 22 Dec is one.",
+    "Cut “(this isn’t a unique opinion)” and “I mean, I kind of hope”. Keep your questions."
+   ]
   }
  ],
  "compares": [
@@ -104,6 +116,29 @@
    "full": {
     "t": "Read the full essay (Orion, free)",
     "u": "https://orionmagazine.org/article/deep-intellect/"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "fromIso": "2026-12-29",
+   "mine": [
+    "I was thinking that the next quantum revolution would be in the biological sciences, not the physical ones. But maybe this is going to be outdated thinking, separating the fields like this, marking territory. Because he also thinks that all fields will be wrapped up together soon. I wonder what it would mean to study the brain, or study the immune system. I wonder if he's right. I mean, I kind of hope he is, because I think (this isn't a unique opinion) that hyperspecialization causes blindness and narrowness, and is part of what's been holding us back in neuroscience, because the brain is one unified system, not completely separable components of memory, decision-making, movement, etc. that can just be stitched together after each part is understood on its own."
+   ],
+   "keep": false,
+   "theirs": {
+    "h": "Siri Hustvedt, on Antonio Damasio’s “The Strange Order of Things” (2018)",
+    "quote": "The mind is master; the body tags along and takes instruction.",
+    "cite": "Los Angeles Review of Books, 2018 (her summary of the view she argues against)",
+    "para": "Hustvedt, a novelist who reads neuroscience, traces the habit of splitting mind from body from the Greeks through Descartes to early cognitive science, which treated the mind as software. She names names and commits, keeping an “I think” only where she means it."
+   },
+   "notes": [
+    "She sums up the view she’s against in one image, master and servant, then takes it apart. Your “stitched together” is already an image; you could build on it.",
+    "Where you write “this isn’t a unique opinion”, she shows whose opinion it is, with history and names.",
+    "She names people (Kurzweil, Panksepp). Your Eve Marder, in the next paragraph, could ground this one."
+   ],
+   "full": {
+    "t": "Read the full essay (Los Angeles Review of Books, free)",
+    "u": "https://lareviewofbooks.org/article/antonio-damasio-feeling-and-the-evolution-of-consciousness-siri-hustvedt-on-the-strange-order-of-things/"
    }
   }
  ],
@@ -229,6 +264,86 @@
      "d": "17 Dec",
      "w": "Timely, but many people are already writing about it. The best parts are small one-liners.",
      "n": "Next: save the one-liners for another piece."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28",
+   "label": "28 Dec–3 Jan (with earlier weeks)",
+   "monday": "Mon 4 Jan",
+   "thread": "Three threads keep coming back: being alone, doing one thing at a time, and what fields miss when they split up.",
+   "ideas": [
+    {
+     "t": "Being alone for a long time",
+     "d": "19, 23, 28 Dec",
+     "w": "Now it has a shape (the wave you found in Laing’s essay: from yourself out to other people and facts, then back to yourself), plenty of raw material, and a scene that shows rather than tells: J saying the Erdős book “sounds sad”.",
+     "n": "Next: open with the desk scene. Bring in Grothendieck, the writers and the stat mech book’s opening about Boltzmann and Ehrenfest one at a time, as Laing does."
+    },
+    {
+     "t": "Sharing research while it’s in progress",
+     "d": "18 Dec",
+     "w": "The most complete argument: a question, a personal stake and a source.",
+     "n": "Next: build it around “I am slow… I keep doggedly at a target.”"
+    },
+    {
+     "t": "The mathematical storm",
+     "d": "17, 29 Dec",
+     "w": "Your friend’s excitement set against everyone else’s worry, partly in his own words. Picks up your 17 Dec questions about AI and science.",
+     "n": "Next: let him talk more; his quotes carry it."
+    },
+    {
+     "t": "Why the pigeon compass hid in the liver",
+     "d": "22 Dec",
+     "w": "Original and close to your research, with an answer you found halfway through. “Senses we hand over to tools” could open it.",
+     "n": "Next: check the eel claim first: their spawning still hasn’t been observed."
+    },
+    {
+     "t": "Writing when everything is all right",
+     "d": "20, 28 Dec",
+     "w": "The challenge’s own question: what you write about when you’re not sad. Two entries already, and a good line from Baek Sehee to push against.",
+     "n": "Next: pick one image, the Boston daydreams or leaving Christianity."
+    },
+    {
+     "t": "What makes time stick",
+     "d": "20, 21 Dec",
+     "w": "A real question with plenty of examples; the Don’t Starve entry adds doing one thing at a time.",
+     "n": "Next: keep the two or three examples that best answer the question."
+    },
+    {
+     "t": "The kiddie train in Swindon",
+     "d": "27 Dec",
+     "w": "Funny and specific: two adults among the toddlers, and the thought that Swindon might be why your partner likes trains.",
+     "n": "Next: could stand alone as a short piece."
+    },
+    {
+     "t": "What essays can do that papers can’t",
+     "d": "23 Dec",
+     "w": "From reading Laing: leave things for later, so the middle stays fresh. Your friend who reads plot summaries first is a good counterpoint.",
+     "n": "Next: could be a short note."
+    },
+    {
+     "t": "Time, not talent, in learning",
+     "d": "18 Dec",
+     "w": "Short and clean, with a strong last line.",
+     "n": "Next: needs one more example or a source."
+    },
+    {
+     "t": "Writing, skiing and maze-running",
+     "d": "19 Dec",
+     "w": "A good hook, but still exploratory.",
+     "n": "Next: let it sit."
+    },
+    {
+     "t": "The Christmas call",
+     "d": "25 Dec",
+     "w": "A lively scene, only one paragraph so far.",
+     "n": "Next: a prompt for another day."
+    },
+    {
+     "t": "The tiny traffic cone",
+     "d": "21 Dec",
+     "w": "Small and funny, only a few lines.",
+     "n": "Next: a prompt for another day."
     }
    ]
   }
