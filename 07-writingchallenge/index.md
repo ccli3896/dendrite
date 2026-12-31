@@ -5,8 +5,8 @@ title: "Writing"
 
 <div class="cal">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="100%" font-family="system-ui, sans-serif">
-<text x="30" y="30" font-size="24" fill="#292b28">Day 12 of 100</text>
-<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 4</text>
+<text x="30" y="30" font-size="24" fill="#292b28">Day 13 of 100</text>
+<text x="666" y="30" font-size="15" text-anchor="end" fill="#656962">Streak: 5</text>
 <text x="10" y="99" font-size="11" fill="#656962">M</text>
 <text x="10" y="179" font-size="11" fill="#656962">W</text>
 <text x="10" y="259" font-size="11" fill="#656962">F</text>
@@ -60,11 +60,13 @@ title: "Writing"
 <text x="128" y="138" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">29</text>
 </a>
 <a href="2026-12-30.html">
-<rect x="110" y="156" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-30: 1093" data-day="30" data-words="1093"></rect>
+<rect x="110" y="156" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-30: 1160" data-day="30" data-words="1160"></rect>
 <text x="128" y="178" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">30</text>
 </a>
-<rect x="110" y="196" width="36" height="36" rx="5" fill="#F1F0F8" tabindex="0" aria-label="2026-12-31: 0" data-day="31" data-words="0"></rect>
-<text x="128" y="218" font-size="12" text-anchor="middle" pointer-events="none" fill="#6B678C">31</text>
+<a href="2026-12-31.html">
+<rect x="110" y="196" width="36" height="36" rx="5" fill="#C9C5E3" aria-label="2026-12-31: 1185" data-day="31" data-words="1185"></rect>
+<text x="128" y="218" font-size="12" text-anchor="middle" pointer-events="none" fill="#292b28">31</text>
+</a>
 <text x="110" y="66" font-size="12" fill="#557568">Jan</text>
 <rect x="110" y="236" width="36" height="36" rx="5" fill="#EDF5F1" tabindex="0" aria-label="2027-01-01: 0" data-day="1" data-words="0"></rect>
 <text x="128" y="258" font-size="12" text-anchor="middle" pointer-events="none" fill="#557568">1</text>
